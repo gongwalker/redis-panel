@@ -6,6 +6,8 @@
 
 Free · No ads · No IAP · No telemetry
 
+[Website](https://mate.gtools.cn/rp/) · [Mac App Store](https://apps.apple.com/app/id6844956497)
+
 [简体中文](README.md) / English
 
 </div>
@@ -20,6 +22,32 @@ RedisPanel is a **free**, native macOS Redis GUI client (SwiftUI + AppKit) that 
 - UI in Simplified Chinese / Traditional Chinese / English
 - Everything (connection profiles, notes) stays on your machine — nothing is uploaded; passwords can optionally be stored in the macOS Keychain
 - No update checks, no embedded analytics — fully offline once installed
+
+### Screenshots
+
+**Connection Management**
+
+![Connection Management](https://image.gtools.cn/rp/chs-light-001.png)
+
+**Key Management**
+
+![Key Management](https://image.gtools.cn/rp/chs-light-002.png)
+
+**Console**
+
+![Console](https://image.gtools.cn/rp/chs-light-003.png)
+
+**Server Info**
+
+![Server Info](https://image.gtools.cn/rp/chs-light-004.png)
+
+**Notes**
+
+![Notes](https://image.gtools.cn/rp/chs-light-005.png)
+
+**Operation Log**
+
+![Operation Log](https://image.gtools.cn/rp/chs-light-006.png)
 
 ### Feature Overview
 
@@ -62,7 +90,8 @@ macOS 12+. Separate builds for Apple Silicon and Intel.
 
 ### Download
 
-DMG installers are published on the [Releases](../../releases) page.
+- **DMG installers** (Apple Silicon and Intel): [Releases](../../releases)
+- **Mac App Store**: see the [website](https://mate.gtools.cn/rp/) (sandboxed; data is independent from the DMG build)
 
 ### Filing an Issue
 

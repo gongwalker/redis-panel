@@ -6,6 +6,8 @@
 
 免费 · 无广告 · 无内购 · 无遥测
 
+[官网](https://mate.gtools.cn/rp/) · [Mac App Store](https://apps.apple.com/app/id6844956497)
+
 简体中文 / [English](README.en.md)
 
 </div>
@@ -20,6 +22,32 @@ RedisPanel 是一款**免费**的原生 macOS Redis 桌面客户端(SwiftUI + Ap
 - 简体中文 / 繁體中文 / English 三语界面
 - 所有数据(连接档案、笔记)只保存在本机,不上传任何东西;密码可选存入 macOS 钥匙串
 - 无更新检查、无内嵌统计,装完就是离线的
+
+### 应用截图
+
+**连接管理**
+
+![连接管理](https://image.gtools.cn/rp/chs-light-001.png)
+
+**键值管理**
+
+![键值管理](https://image.gtools.cn/rp/chs-light-002.png)
+
+**控制台**
+
+![控制台](https://image.gtools.cn/rp/chs-light-003.png)
+
+**服务器信息**
+
+![服务器信息](https://image.gtools.cn/rp/chs-light-004.png)
+
+**笔记**
+
+![笔记](https://image.gtools.cn/rp/chs-light-005.png)
+
+**操作记录**
+
+![操作记录](https://image.gtools.cn/rp/chs-light-006.png)
 
 ### 功能一览
 
@@ -62,7 +90,8 @@ macOS 12+,提供 Apple Silicon 与 Intel 两种构建。
 
 ### 下载
 
-安装包(DMG)发布于 [Releases](../../releases)。
+- **DMG 安装包**(Apple Silicon 与 Intel):[Releases](../../releases)
+- **Mac App Store**:见[官网](https://mate.gtools.cn/rp/)(沙盒运行,数据与 DMG 版相互独立)
 
 ### 提交 Issue
 
